@@ -1,13 +1,15 @@
+
 <div align="center">
 
 # Hi, I'm Ariel Rojas 👋
 
-### Full Stack Developer | Angular · TypeScript · C# · ASP.NET Core
+### Full Stack Developer | C# · .NET · ASP.NET Core · Angular
 
-Building practical web applications, learning continuously, and turning ideas into working software.
+Building practical, reliable, and maintainable software solutions.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arojases.github.io/Portafolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arojases)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/arielrojasescudero/)
 
 </div>
 
@@ -15,50 +17,65 @@ Building practical web applications, learning continuously, and turning ideas in
 
 ## 👨‍💻 About Me
 
-- 🎓 Software developer with a background in Computer Engineering and ongoing Software Development studies.
-- 💻 Interested in building full-stack applications with **Angular, TypeScript, C#, and ASP.NET Core**.
-- 🛠️ Experienced with web development, databases, software testing, and IT support.
-- 🌱 Currently strengthening my skills in software architecture, testing, and backend development.
-- 🤝 Open to collaboration, open-source contributions, and junior software development opportunities.
-- 🌎 Based in Chile.
+- 🎓 Computer Engineering graduate, currently pursuing a Bachelor of Science in Software Development at BYU-Idaho.
+- 💻 Full Stack Developer with a primary focus on **C#, .NET, and ASP.NET Core**.
+- 🚀 Actively designing and developing software through independent projects.
+- 🛠️ Practical experience with web applications, REST APIs, authentication, databases, and software testing.
+- 💼 Professional background in IT support, infrastructure, and operational continuity.
+- 🌱 Continuously improving my skills in software architecture, backend development, and software quality.
+- 🤝 Open to software development opportunities and collaboration.
+- 🌎 Based in Chile | Native Spanish | Advanced English.
 
 ## 🧰 Tech Stack
 
-**Frontend**
+**Primary Stack — .NET Development**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+
+**Frontend Development**
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-**Backend & Databases**
+**Databases**
 
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Tools & Practices**
+**Additional Development**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+
+**Development Tools & Practices**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Testing](https://img.shields.io/badge/Software_Testing-2E8B57?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Software Testing](https://img.shields.io/badge/Software_Testing-2E8B57?style=flat-square)
+
+**Game Development**
+
+![Unity](https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white)
 
 ## 🚀 Featured Projects
 
-| Project | Description | Repository |
+| Project | Description | Links |
 | --- | --- | --- |
-| **CashBoard Family** | Angular + ASP.NET Core finance app with JWT, family roles, budgets, savings goals, and debts. | [View code](https://github.com/arojases/CashBoard-Family) |
-| **IT Incident Manager** | Python + Flask application for IT incident reports, PDF attachments, status tracking, change history, and user permissions. Built from a workplace need, with an interactive demo using fictional data. | [View code](https://github.com/arojases/Gestion-de-Incidentes) · [Demo](https://arojases.github.io/Gestion-de-Incidentes/) |
-| **Developer Portfolio** | My personal portfolio showcasing projects and skills. | [View website](https://arojases.github.io/Portafolio/) · [Code](https://github.com/arojases/Portafolio) |
-| **Contact Management** | Django + Bootstrap contact CRUD with search, pagination, avatars, and validation. | [View code](https://github.com/arojases/Gestion-de-contactos--django---bootstrap---sqlite-) |
-| **CSE325 Project** | ASP.NET Core 10 coursework: movie CRUD with MVC, Razor Pages, EF Core, and SQLite. | [View code](https://github.com/arojases/CSE325_Project) |
+| **CashBoard Family** | Full-stack financial management application built with C#, ASP.NET Core, Angular, and PostgreSQL. Features JWT authentication, role-based authorization, budgets, savings goals, and debt management. | [Source Code](https://github.com/arojases/CashBoard-Family) · [Portfolio](https://arojases.github.io/Portafolio/) |
+| **IT Incident Manager** | Python and Flask application developed from a real workplace need, featuring incident tracking, PDF management, user permissions, audit history, and automated security tests. | [Source Code](https://github.com/arojases/Gestion-de-Incidentes) · [Live Demo](https://arojases.github.io/Gestion-de-Incidentes/) |
+| **Ashveil Relics** | Playable 2D dark fantasy action RPG built with C# and Unity 6, featuring combat systems, enemy AI, quest progression, and a two-phase boss battle. | [Technical Showcase](https://github.com/arojases/AshveilRelics-Showcase) · [Download Game](https://arojases.itch.io/ashveil-relics) |
+| **Developer Portfolio** | Bilingual Angular 21 portfolio with reusable components, technical case studies, architecture diagrams, interactive demos, automated testing, and CI/CD. | [Source Code](https://github.com/arojases/Portafolio) · [Live Website](https://arojases.github.io/Portafolio/) |
+
+Visit my portfolio for detailed case studies, application screenshots, architecture diagrams, technical decisions, and interactive demonstrations.
 
 ## 📊 GitHub Activity
 
@@ -70,13 +87,14 @@ Building practical web applications, learning continuously, and turning ideas in
 
 </div>
 
-> Activity widgets are provided by third-party services and may sometimes be unavailable. My repositories and contribution history are always accessible directly from my GitHub profile.
+> Activity widgets are provided by third-party services and may occasionally be unavailable.
 
 ## 📫 Let's Connect
 
-I enjoy learning from other developers and collaborating on useful software projects. Feel free to explore my repositories, open an issue, or connect with me!
+I'm interested in software engineering and full-stack development opportunities, particularly with C# and .NET.
 
 - 🌐 [Portfolio](https://arojases.github.io/Portafolio/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/arielrojasescudero/)
 - 💻 [GitHub](https://github.com/arojases)
 
 ---
@@ -86,3 +104,4 @@ I enjoy learning from other developers and collaborating on useful software proj
 *Thanks for visiting my profile! ⭐*
 
 </div>
+
