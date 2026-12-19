@@ -1,9 +1,8 @@
-
 <div align="center">
 
 # Hi, I'm Ariel Rojas 👋
 
-### Full Stack Developer | C# · .NET · ASP.NET Core · Angular
+### Full Stack Developer | C# · .NET · ASP.NET Core · Angular · Blazor
 
 Building practical, reliable, and maintainable software solutions.
 
@@ -19,7 +18,7 @@ Building practical, reliable, and maintainable software solutions.
 
 - 🎓 Computer Engineering graduate, currently pursuing a Bachelor of Science in Software Development at BYU-Idaho.
 - 💻 Full Stack Developer with a primary focus on **C#, .NET, and ASP.NET Core**.
-- 🚀 Actively designing and developing software through independent projects.
+- 🚀 Actively designing and developing software through independent and collaborative projects.
 - 🛠️ Practical experience with web applications, REST APIs, authentication, databases, and software testing.
 - 💼 Professional background in IT support, infrastructure, and operational continuity.
 - 🌱 Continuously improving my skills in software architecture, backend development, and software quality.
@@ -33,6 +32,7 @@ Building practical, reliable, and maintainable software solutions.
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core Identity](https://img.shields.io/badge/ASP.NET_Core_Identity-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 
@@ -60,6 +60,7 @@ Building practical, reliable, and maintainable software solutions.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Software Testing](https://img.shields.io/badge/Software_Testing-2E8B57?style=flat-square)
 
 **Game Development**
@@ -70,8 +71,9 @@ Building practical, reliable, and maintainable software solutions.
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **CashBoard Family** | Full-stack financial management application built with C#, ASP.NET Core, Angular, and PostgreSQL. Features JWT authentication, role-based authorization, budgets, savings goals, and debt management. | [Source Code](https://github.com/arojases/CashBoard-Family) · [Portfolio](https://arojases.github.io/Portafolio/) |
+| **SkillShare** | Collaborative academic project built with .NET 10, Blazor, ASP.NET Core Identity, EF Core, and Supabase PostgreSQL. My contributions include authentication, user profiles, and a personalized dashboard. | [Source Code](https://github.com/arojases/The_Debuggers/tree/main/SkillShare) · [Case Study](https://arojases.github.io/Portafolio/projects/skillshare/) |
 | **IT Incident Manager** | Python and Flask application developed from a real workplace need, featuring incident tracking, PDF management, user permissions, audit history, and automated security tests. | [Source Code](https://github.com/arojases/Gestion-de-Incidentes) · [Live Demo](https://arojases.github.io/Gestion-de-Incidentes/) |
+| **CashBoard Family** | Full-stack financial management application built with C#, ASP.NET Core, Angular, and PostgreSQL. Features JWT authentication, role-based authorization, budgets, savings goals, and debt management. | [Source Code](https://github.com/arojases/CashBoard-Family) · [Case Study](https://arojases.github.io/Portafolio/projects/cashboard-family/) |
 | **Ashveil Relics** | Playable 2D dark fantasy action RPG built with C# and Unity 6, featuring combat systems, enemy AI, quest progression, and a two-phase boss battle. | [Technical Showcase](https://github.com/arojases/AshveilRelics-Showcase) · [Download Game](https://arojases.itch.io/ashveil-relics) |
 | **Developer Portfolio** | Bilingual Angular 21 portfolio with reusable components, technical case studies, architecture diagrams, interactive demos, automated testing, and CI/CD. | [Source Code](https://github.com/arojases/Portafolio) · [Live Website](https://arojases.github.io/Portafolio/) |
 
@@ -104,4 +106,3 @@ I'm interested in software engineering and full-stack development opportunities,
 *Thanks for visiting my profile! ⭐*
 
 </div>
-
